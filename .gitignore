@@ -1,0 +1,34 @@
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+
+# Environment variables
+.env
+.envrc
+
+# dbt profiles (usually contains credentials)
+profiles.yml
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# dbt Cloud
+dbt_cloud.yml
